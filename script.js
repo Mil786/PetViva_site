@@ -1,10 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* =========================================================
-     CONFIGURAÇÃO DE CONTATO
-
-     ALTERE SOMENTE ESTES 3 DADOS
-     ========================================================= */
+  /*CONFIGURAÇÃO DE CONTATO*/
 
   const CONTACT = {
 
@@ -14,14 +10,12 @@ document.addEventListener('DOMContentLoaded', () => {
       'https://www.instagram.com/teste/',
 
     email:
-      'contato@petviva.com.br'
+      'contato@petteste.com.br'
 
   };
 
 
-  /* =========================================================
-     WHATSAPP
-     ========================================================= */
+  /*WHATSAPP*/
 
   const whatsappMessage =
     'Olá! Vim pelo site da PetViva e gostaria de mais informações sobre os serviços.';
@@ -43,9 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-  /* =========================================================
-     INSTAGRAM
-     ========================================================= */
+  /*INSTAGRAM*/
 
   document
     .querySelectorAll('.instagram-link')
@@ -60,9 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-  /* =========================================================
-     E-MAIL
-     ========================================================= */
+  /*E-MAIL*/
 
   document
     .querySelectorAll('a[href^="mailto:"]')
@@ -77,9 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-  /* =========================================================
-     BOTÃO FLUTUANTE WHATSAPP
-     ========================================================= */
+  /*BOTÃO FLUTUANTE WHATSAPP*/
 
   if (!document.querySelector('.whatsapp-float')) {
 
@@ -113,9 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     ANO AUTOMÁTICO
-     ========================================================= */
+  /*ANO AUTOMÁTICO*/
 
   const anoEl =
     document.getElementById('anoAtual');
@@ -128,9 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     HEADER COM SOMBRA AO ROLAR
-     ========================================================= */
+  /*HEADER COM SOMBRA AO ROLAR*/
 
   const header =
     document.querySelector('.site-header');
@@ -157,9 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     MENU MOBILE
-     ========================================================= */
+  /*MENU MOBILE*/
 
   const navToggle =
     document.getElementById('navToggle');
@@ -253,9 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     ANIMAÇÃO AO ENTRAR NA TELA
-     ========================================================= */
+  /*ANIMAÇÃO AO ENTRAR NA TELA*/
 
   const revealEls =
     document.querySelectorAll(
@@ -322,9 +302,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     SLIDER DE DEPOIMENTOS
-     ========================================================= */
+  /*SLIDER DE DEPOIMENTOS*/
 
   const track =
     document.getElementById(
@@ -475,9 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* =========================================================
-     ROLAGEM SUAVE
-     ========================================================= */
+  /*ROLAGEM SUAVE*/
 
   document
     .querySelectorAll(
